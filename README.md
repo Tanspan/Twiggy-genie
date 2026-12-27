@@ -2,8 +2,8 @@
 
 I built food ordering across 6 cities (120 restaurants, 3,000 dishes). It has three pieces: a commerce API, an authenticated MCP server (Streamable HTTP), and Genie, my web agent that orders through the same MCP tools.
 
-- **Live app:** `ADD-URL-AFTER-DEPLOYING`
-- **MCP endpoint:** `ADD-URL-AFTER-DEPLOYING/mcp`
+- **Live app:** `[ADD-URL-AFTER-DEPLOYING](https://twiggy-genie-aynf.onrender.com)`
+- **MCP endpoint:** `[ADD-URL-AFTER-DEPLOYING/mcp](https://twiggy-genie-aynf.onrender.com/mcp)`
 - **Design:** [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## Test token
