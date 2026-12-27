@@ -101,3 +101,20 @@ Covers sign-up and login, per-user isolation, all 8 MCP tools, confirmation id r
 - Allergen checks use the dataset's fields, not real kitchen ingredients.
 - Over MCP, the saved budget is flagged as `over_budget`, not blocked.
 - AI wording can be wrong; the order preview holds the true figures.
+
+## Demo
+
+https://drive.google.com/file/d/1qsrNe9j2D-5_Hh60w7yKyyoyQ9QVO-ZJ/view?usp=sharing
+
+## Result
+
+<img width="1099" height="408" alt="Screenshot 2026-12-27 204008" src="https://github.com/user-attachments/assets/635653bc-a025-4352-a0a6-03a6dd1a3d8b" />
+
+<img width="1093" height="391" alt="Screenshot 2026-12-27 204029" src="https://github.com/user-attachments/assets/8f65af27-5235-4b80-97b1-c0cafe707a09" />
+
+
+
+
+
+
+
