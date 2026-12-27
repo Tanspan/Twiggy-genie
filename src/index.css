@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0f0b0a;
+  --color-espresso: #1a1210;
+  --color-parchment: #f6f1e8;
+  --color-cream: #ede5d8;
+  --color-ink: #1e1613;
+  --color-ink-muted: #5d514b;
+  --color-saffron: #d97706;
+  --color-gold: #e5a93c;
+  --color-burgundy: #7a1c22;
+  --color-leaf: #1b4332;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Tabular figures for prices, IDs, ETAs, and ratings */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar for dark drawers and horizontal filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Leaflet map container polish with safe cartographic backdrop if tiles stall */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background:
+    linear-gradient(to right, rgba(30, 22, 19, 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(30, 22, 19, 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    #efe8db;
+}
+
+.twiggy-div-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Smooth page flip / fade transition for Menu Book and Hero worlds */
+@keyframes softReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.6deg);
+  }
+}
+
+.animate-soft-reveal {
+  animation: softReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-soft-reveal,
+  .animate-gentle-float {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

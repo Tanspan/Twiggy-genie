@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Editorial restaurant discovery and food ordering frontend interface built on the Twiggy Genie dataset across 6 Indian cities, 120 restaurants, and 3,000 dishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
